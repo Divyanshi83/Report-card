@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Report Card | School Management System</title>
+
+
+    <!-- Google Font -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- Report Card CSS -->
+    <link
+        rel="stylesheet"
+        href="report-card.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside
+        class="sidebar"
+        id="sidebar"
+    >
+
+
+        <!-- =================================================
+             BRAND
+        ================================================== -->
+
+        <div class="sidebar-brand">
+
+            <img
+                src="student logo.png"
+                alt="School Logo"
+                class="sidebar-logo"
+            >
+
+            <h1>
+                School<br>
+                Management<br>
+                System
+            </h1>
+
+            <div class="brand-line"></div>
+
+        </div>
+
+
+        <!-- =================================================
+             NAVIGATION
+        ================================================== -->
+
+        <nav class="navigation">
+
+
+            <!-- Dashboard -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <!-- Attendance -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-regular fa-calendar-check"></i>
+
+                <span>
+                    Attendance
+                </span>
+
+            </a>
+
+
+            <!-- My Subjects -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    My Subjects
+                </span>
+
+            </a>
+
+
+            <!-- Time Table -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    Time Table
+                </span>
+
+            </a>
+
+
+            <!-- Exams -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-regular fa-file-lines"></i>
+
+                <span>
+                    Exams
+                </span>
+
+            </a>
+
+
+            <!-- Report Card -->
+
+            <a
+                href="#"
+                class="nav-item active"
+            >
+
+                <i class="fa-regular fa-file-lines"></i>
+
+                <span>
+                    Report Card
+                </span>
+
+            </a>
+
+
+            <!-- Results -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-solid fa-chart-column"></i>
+
+                <span>
+                    Results
+                </span>
+
+            </a>
+
+
+            <!-- Fees -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-solid fa-wallet"></i>
+
+                <span>
+                    Fees
+                </span>
+
+            </a>
+
+
+            <!-- Notices -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-regular fa-bell"></i>
+
+                <span>
+                    Notices
+                </span>
+
+            </a>
+
+
+            <!-- Profile -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <!-- Settings -->
+
+            <a
+                href="#"
+                class="nav-item"
+            >
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <!-- Logout -->
+
+            <a
+                href="#"
+                class="nav-item logout"
+            >
+
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- =================================================
+             SCHOOL DECORATION
+        ================================================== -->
+
+        <div class="sidebar-school">
+
+
+            <!-- Flag -->
+
+            <div class="school-flag">
+
+                <div class="flag-pole"></div>
+
+                <div class="flag"></div>
+
+            </div>
+
+
+            <!-- School Building -->
+
+            <div class="school-building">
+
+
+                <!-- Roof -->
+
+                <div class="school-roof"></div>
+
+
+                <!-- Main Building -->
+
+                <div class="school-main">
+
+
+                    <!-- Center Tower -->
+
+                    <div class="school-tower">
+
+
+                        <!-- Clock -->
+
+                        <div class="school-clock">
+
+                            <span></span>
+
+                        </div>
+
+
+                        <!-- Door -->
+
+                        <div class="school-door"></div>
+
+
+                    </div>
+
+
+                    <!-- Left Wing -->
+
+                    <div class="school-wing left-wing">
+
+                        <div class="window"></div>
+
+                        <div class="window"></div>
+
+                        <div class="window"></div>
+
+                    </div>
+
+
+                    <!-- Right Wing -->
+
+                    <div class="school-wing right-wing">
+
+                        <div class="window"></div>
+
+                        <div class="window"></div>
+
+                        <div class="window"></div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+             TOP BAR
+        ================================================== -->
+
+        <header class="topbar">
+
+
+            <!-- Hamburger -->
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Open menu"
+            >
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <!-- Top Right -->
+
+            <div class="topbar-right">
+
+
+                <!-- Notification -->
+
+                <button
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span>
+                        3
+                    </span>
+
+                </button>
+
+
+                <!-- Student Profile -->
+
+                <div class="student-profile">
+
+
+                    <div class="profile-avatar">
+                        DS
+                    </div>
+
+
+                    <div class="profile-info">
+
+                        <strong>
+                            Divyanshi
+                        </strong>
+
+                        <small>
+                            Student
+                        </small>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================================
+             PAGE CONTENT
+        ================================================== -->
+
+        <div class="content">
+
+
+            <!-- =================================================
+                 PAGE HEADER
+            ================================================== -->
+
+            <div class="page-header">
+
+
+                <div>
+
+                    <h2>
+                        Report Card
+                    </h2>
+
+                    <p>
+                        View your academic performance and achievements.
+                    </p>
+
+                </div>
+
+
+                <!-- Academic Year -->
+
+                <div class="academic-year">
+
+                    <strong>
+                        Academic Year
+                    </strong>
+
+
+                    <div class="year-select">
+
+                        <i class="fa-regular fa-calendar"></i>
+
+
+                        <select>
+
+                            <option selected>
+                                2025 - 2026
+                            </option>
+
+                            <option>
+                                2024 - 2025
+                            </option>
+
+                            <option>
+                                2023 - 2024
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 STUDENT SUMMARY
+            ================================================== -->
+
+            <section class="student-summary">
+
+
+                <!-- Student Information -->
+
+                <div class="student-info">
+
+
+                    <div class="student-photo">
+
+                        <div class="avatar-girl">
+                            👩🏻‍🎓
+                        </div>
+
+                    </div>
+
+
+                    <div class="student-details">
+
+                        <h3>
+                            Divyanshi Sharma
+                        </h3>
+
+
+                        <p>
+                            Admission No. :
+                            <strong>
+                                2025-1001
+                            </strong>
+                        </p>
+
+
+                        <p>
+                            Class :
+                            <strong>
+                                10th (A)
+                            </strong>
+                        </p>
+
+
+                        <p>
+                            Roll No. :
+                            <strong>
+                                12
+                            </strong>
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- Overall Percentage -->
+
+                <div class="summary-stat">
+
+                    <span>
+                        Overall Percentage
+                    </span>
+
+                    <strong class="percentage">
+                        87.60%
+                    </strong>
+
+                    <div class="small-grade green">
+                        A
+                    </div>
+
+                </div>
+
+
+                <!-- Grade -->
+
+                <div class="summary-stat">
+
+                    <span>
+                        Grade
+                    </span>
+
+                    <strong class="main-grade">
+                        A
+                    </strong>
+
+                    <small>
+                        Excellent
+                    </small>
+
+                </div>
+
+
+                <!-- Attendance -->
+
+                <div class="summary-stat">
+
+                    <span>
+                        Attendance
+                    </span>
+
+                    <strong class="percentage">
+                        85.7%
+                    </strong>
+
+                    <div class="attendance-good">
+
+                        Good
+
+                        <i class="fa-solid fa-arrow-up"></i>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================================
+                 SUBJECT WISE MARKS
+            ================================================== -->
+
+            <section class="marks-card">
+
+
+                <h3>
+                    Subject Wise Marks
+                </h3>
+
+
+                <div class="table-wrapper">
+
+
+                    <table>
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Subject
+                                </th>
+
+                                <th>
+                                    Periodical I<br>
+                                    (20)
+                                </th>
+
+                                <th>
+                                    Periodical II<br>
+                                    (20)
+                                </th>
+
+                                <th>
+                                    Half Yearly<br>
+                                    (60)
+                                </th>
+
+                                <th>
+                                    Annual Exam<br>
+                                    (100)
+                                </th>
+
+                                <th>
+                                    Total<br>
+                                    (200)
+                                </th>
+
+                                <th>
+                                    Percentage
+                                </th>
+
+                                <th>
+                                    Grade
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <!-- English -->
+
+                            <tr>
+
+                                <td class="subject-name">
+                                    English
+                                </td>
+
+                                <td>
+                                    18
+                                </td>
+
+                                <td>
+                                    17
+                                </td>
+
+                                <td>
+                                    48
+                                </td>
+
+                                <td>
+                                    85
+                                </td>
+
+                                <td>
+                                    168/200
+                                </td>
+
+                                <td>
+                                    84.00%
+                                </td>
+
+                                <td>
+
+                                    <span class="grade grade-a">
+                                        A
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <!-- Hindi -->
+
+                            <tr>
+
+                                <td class="subject-name">
+                                    Hindi
+                                </td>
+
+                                <td>
+                                    17
+                                </td>
+
+                                <td>
+                                    16
+                                </td>
+
+                                <td>
+                                    46
+                                </td>
+
+                                <td>
+                                    80
+                                </td>
+
+                                <td>
+                                    159/200
+                                </td>
+
+                                <td>
+                                    79.50%
+                                </td>
+
+                                <td>
+
+                                    <span class="grade grade-bplus">
+                                        B+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <!-- Mathematics -->
+
+                            <tr>
+
+                                <td class="subject-name">
+                                    Mathematics
+                                </td>
+
+                                <td>
+                                    20
+                                </td>
+
+                                <td>
+                                    19
+                                </td>
+
+                                <td>
+                                    55
+                                </td>
+
+                                <td>
+                                    92
+                                </td>
+
+                                <td>
+                                    186/200
+                                </td>
+
+                                <td>
+                                    93.00%
+                                </td>
+
+                                <td>
+
+                                    <span class="grade grade-aplus">
+                                        A+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <!-- Science -->
+
+                            <tr>
+
+                                <td class="subject-name">
+                                    Science
+                                </td>
+
+                                <td>
+                                    19
+                                </td>
+
+                                <td>
+                                    18
+                                </td>
+
+                                <td>
+                                    52
+                                </td>
+
+                                <td>
+                                    87
+                                </td>
+
+                                <td>
+                                    176/200
+                                </td>
+
+                                <td>
+                                    88.00%
+                                </td>
+
+                                <td>
+
+                                    <span class="grade grade-a">
+                                        A
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <!-- Social Science -->
+
+                            <tr>
+
+                                <td class="subject-name">
+                                    Social Science
+                                </td>
+
+                                <td>
+                                    18
+                                </td>
+
+                                <td>
+                                    17
+                                </td>
+
+                                <td>
+                                    49
+                                </td>
+
+                                <td>
+                                    83
+                                </td>
+
+                                <td>
+                                    167/200
+                                </td>
+
+                                <td>
+                                    83.50%
+                                </td>
+
+                                <td>
+
+                                    <span class="grade grade-a">
+                                        A
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <!-- Computer -->
+
+                            <tr>
+
+                                <td class="subject-name">
+                                    Computer
+                                </td>
+
+                                <td>
+                                    19
+                                </td>
+
+                                <td>
+                                    19
+                                </td>
+
+                                <td>
+                                    56
+                                </td>
+
+                                <td>
+                                    94
+                                </td>
+
+                                <td>
+                                    188/200
+                                </td>
+
+                                <td>
+                                    94.00%
+                                </td>
+
+                                <td>
+
+                                    <span class="grade grade-aplus">
+                                        A+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================================
+                 BOTTOM CARDS
+            ================================================== -->
+
+            <section class="bottom-grid">
+
+
+                <!-- =================================================
+                     GRADE SCALE
+                ================================================== -->
+
+                <div class="bottom-card">
+
+
+                    <h3>
+                        Grade Scale
+                    </h3>
+
+
+                    <div class="grade-list">
+
+
+                        <div>
+
+                            <span>
+                                91 - 100%
+                            </span>
+
+                            <b class="grade grade-aplus">
+                                A+
+                            </b>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                81 - 90%
+                            </span>
+
+                            <b class="grade grade-a">
+                                A
+                            </b>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                71 - 80%
+                            </span>
+
+                            <b class="grade grade-bplus">
+                                B+
+                            </b>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                61 - 70%
+                            </span>
+
+                            <b class="grade grade-b">
+                                B
+                            </b>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                51 - 60%
+                            </span>
+
+                            <b class="grade grade-c">
+                                C
+                            </b>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Below 50%
+                            </span>
+
+                            <b class="grade grade-d">
+                                D
+                            </b>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                     OVERALL PERFORMANCE
+                ================================================== -->
+
+                <div class="bottom-card performance-card">
+
+
+                    <h3>
+                        Overall Performance
+                    </h3>
+
+
+                    <div class="performance-circle">
+
+
+                        <div class="circle-inner">
+
+                            <strong>
+                                87.60%
+                            </strong>
+
+                            <span>
+                                Excellent
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="performance-message">
+
+                        You are doing great!<br>
+
+                        Keep up the excellent work.
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                     REMARKS
+                ================================================== -->
+
+                <div class="bottom-card remarks-card">
+
+
+                    <h3>
+                        Remarks
+                    </h3>
+
+
+                    <div class="quote-mark">
+                        “
+                    </div>
+
+
+                    <p>
+
+                        Divyanshi is a bright and
+                        hardworking student. She shows
+                        great interest in all subjects and
+                        has performed excellently
+                        throughout the year.
+
+                    </p>
+
+
+                    <div class="signature">
+
+                        <div class="signature-line">
+                            ____________
+                        </div>
+
+                        <span>
+                            Class Teacher
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================================
+                 NOTE
+            ================================================== -->
+
+            <section class="report-note">
+
+
+                <div class="note-icon">
+
+                    <i class="fa-solid fa-info"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Note:
+                    </strong>
+
+                    <p>
+                        This is a computer generated report card
+                        and does not require any signature.
+                    </p>
+
+                </div>
+
+
+                <span class="report-date">
+                    Date : 17 May 2026
+                </span>
+
+
+            </section>
+
+
+        </div>
+
+
+    </main>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     MOBILE SIDEBAR OVERLAY
+====================================================== -->
+
+<div
+    class="sidebar-overlay"
+    id="sidebarOverlay"
+></div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+====================================================== -->
+
+<script src="report-card.js"></script>
+
+
+</body>
+
+</html>
